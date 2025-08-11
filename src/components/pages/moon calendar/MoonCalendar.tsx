@@ -62,6 +62,16 @@ const MOONS: MoonType[] = [
     title: 'Luna vasija',
     date: '09-08-2025',
     description: 'Los nahuas creían que la luna era como una vasija llena de pulque que cada noche vertía un poco de su contenido sobre la tierra hasta quedar vacía, así se explicaban las fases lunares.'
+  },
+  {
+    id: 'quetzalcoatl',
+    image: {
+      src: 'https://i.ibb.co/MDRh5wjw/IMG-20250227-161225.jpg',
+      alt: ''
+    },
+    title: 'Luna de Quetzalcoatl',
+    date: '',
+    description: 'Esta imagen está inpirada en la piedra del sol. dos serpientes envuelven al sol, pero en este caso estan alrededor de la luna'
   }
 ]
 
