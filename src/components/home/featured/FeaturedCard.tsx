@@ -7,6 +7,7 @@ import './featured_card.css'
 import { DEVELOPMENT_ROUTES, SUPPORTED_ROUTES } from "../../../constants/suported_routes";
 import ComingSoonBtn from "../../ui/buttons/ComingSoonBtn";
 import FeatureButton from "../../ui/buttons/FeatureBtn";
+import { WordOfTheDay } from "../../aprende_nahuatl/AprendeNahuatl.tsx";
 
 
 // COMPONENTS
@@ -53,7 +54,9 @@ const Featured = (feature : featureProps) => {
   const onDevelopment = Object.values(DEVELOPMENT_ROUTES).includes(feature.path)
 
   return (
-    <FeatureCard feature={feature} onDevelopment={onDevelopment}/>  
+    <>
+      <FeatureCard feature={feature} onDevelopment={onDevelopment}/>  
+    </>
   )
 }
 

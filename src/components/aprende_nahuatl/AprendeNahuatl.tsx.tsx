@@ -20,7 +20,7 @@ interface WordOfTheDay {
   exampleTranslation?: string;
 }
 
-const WordOfTheDay: React.FC<WordType> = (word) => {
+export const WordOfTheDay: React.FC<WordType> = (word) => {
   return(
     <section className="bg-[#494b5d57] p-10 flex flex-col gap-6">
       <div className="flex justify-between align-middle">
