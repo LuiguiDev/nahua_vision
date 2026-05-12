@@ -69,7 +69,7 @@ const ShortPitch = () => {
     <div className="w-full md:grid grid-cols-2">
       <div className="w-full mb-4">
         <p className="text-white"><strong>¿Qué es <span translate="no">nahua vision?</span></strong></p>
-        <p className="text-white">Una guía para explorar el universo a través de los ojos de los antiguos mexicanos</p>
+        <p className="text-white">Un proyecto que pretende documentar la cultura del México prehispánico y su forma de ver y apreciar el mundo</p>
       </div>
       <LuisCard />
     </div>

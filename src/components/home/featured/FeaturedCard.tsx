@@ -55,7 +55,8 @@ const Featured = (feature : featureProps) => {
 
   return (
     <>
-      <FeatureCard feature={feature} onDevelopment={onDevelopment}/>  
+      <FeatureCard feature={feature} onDevelopment={onDevelopment}/>
+      
     </>
   )
 }
