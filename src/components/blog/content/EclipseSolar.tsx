@@ -6,10 +6,10 @@ const EclipseSolar = () => {
       <header className="blog_title">
         <img src="https://i.ibb.co/W2qKTD4/meztli-cualo-gpt.webp" alt="" className="blog_header_image" />
         <h2 className="title">
-          Explorando el Misterio Cósmico: Eclipses Solares y su Magia Inigualable
+          Sobre los eclipses y su interpretación nahua.
         </h2>
         <p className="caption">
-          Los eclipses solares, esos momentos mágicos en los que la Luna cubre momentáneamente al Sol, son eventos celestiales que han capturado la imaginación de la humanidad a lo largo de la historia. ¿Qué es lo que hace que estos fenómenos sean tan fascinantes y cómo han sido interpretados a lo largo del tiempo en México?
+          Los eventos astrónómicos han capturado la imaginación de la humanidad a lo largo de la historia. ¿Qué es lo que hace que estos fenómenos sean tan fascinantes y cómo han sido interpretados a lo largo del tiempo en México?
         </p>
       </header>
 

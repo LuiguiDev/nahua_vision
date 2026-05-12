@@ -1,0 +1,65 @@
+<about>
+  Nahua Vision es un proyecto personal, un intento de documentar la cultura del México prehispánico, volverla atractiva para gente joven e informar a los extranjeros interesados. Este esfuerzo es amplio, y busco conectar con personas que tengan proyectos culturales relacionados. Estoy interesado en construir alianzas que amplifiquen el impacto de nuestras iniciativas y quizá así pueda conseguir patrocinadores o clientes para mi proyecto y a cambio incluiré un anuncio en una feature específica del proyecto relacionada con algo que ofrezca el patrocinador o cliente para dirigir tráfico y sus proyectos. Adjunto el código del proyecto para que tengas el contexto completo.
+</about>
+
+<características-principales>
+  <planetario-virtual>
+    Es un escenario 3D, una especie de planetario donde el usuario gira la mira para ver modelos 3D de los glifos que representan los astros en la cosmovisión nahua.
+    Descubre los nombres aztecas de los astros.
+    Visualiza modelos 3D de glifos representativos como:
+      Meztli (Luna)
+      Tonatiuh (Sol)
+      Citlalin Popoca (Cometa)
+    El objetivo es que el usuario navegue por el cosmos desde la perspectiva de la cosmovisión nahua.
+  </planetario-virtual>
+
+  <quiz-de-astronomía-azteca>
+    El objetivo es poner a prueba lo aprendido en el planetario
+    Pon a prueba tus conocimientos sobre astronomía y cosmovisión prehispánica.
+    Preguntas interactivas como:
+      * ¿Qué representa el círculo rojo del glifo de Tonatiuh?
+      * ¿Cómo se dice "estrella fugaz" en náhuatl?
+    Diseñado para educar de forma divertida.
+  </quiz-de-astronomía-azteca>
+
+  <calendario-lunar-2025>
+    Para cada luna del año hice un diseño, una imagen de la luna a la que añadí motivos de arte prehispánico para explicar algun concepto de la cultura.
+    Combina arte y astronomía en representaciones únicas.
+  </calendario-lunar-2025>
+
+  <descubre-tu-tonalli>
+    Los mexicas tenían algo parecido al horoscopo griego, no estoy de acuerdo con la idea de un horóscopo, pero creo que sería bonito que las personas conocieran las ideas y los siímblos que habían por acá - y que aún persisten-
+    La funcionalidad consiste en calculat tu fecha de nacimiento en el calendario azteca y aprende sobre su significado en la cultura prehispánica.
+  </descubre-tu-tonalli>
+
+  <fondos-de-pantalla-exclusivos>
+    Descarga diseños basados en glifos y elementos de la cosmovisión nahua.
+  </fondos-de-pantalla-exclusivos>
+
+  <aprender-náhuatl>
+    Fauna en Náhuatl:
+      - Una página dedicada al aprendizaje de los nombres de los animales en náhuatl.
+      - Permitirá a los usuarios conocer las especies nativas de México y su relación con la lengua.
+    Expresiones y Toponimias:
+      - Una página para aprender palabras y frases de interés en náhuatl.
+      - En la Ciudad de México, muchos lugares conservan su nombre original en náhuatl. Para reforzar este vínculo cultural, la app podrá acceder a la ubicación del usuario y enviar notificaciones como:
+          * "Pasaste por Churubusco, que significa 'Lugar donde se adora a Huitzilopochtli'. Haz clic para conocer más."
+      * Si el usuario no concede acceso a la ubicación, se enviará una notificación alternativa con una "Palabra del día", como:
+          * "Cihuateteo: Mujeres divinas."
+  </aprender-náhuatl>
+
+  <blog>
+    Escritos sobre lo que aprendo de la cultura en texto plano, sin mucha interactividad y apoyándome de los recursos generados en las otras funcionalidades como en fondos de pantalla, las imagenes del calendario lunar o dibujos que he hecho.
+  </blog>
+
+<características-principales>
+
+Stack de tecnologías:
+* React, React Router, TypeScript, Tailwind, Vite, Three.JS
+
+Color palette:
+  - #C4C7FF (main)
+  - #FF9A00 (secondary)
+  - #1d1d1b (background)
+  - #fff (texts)
+	

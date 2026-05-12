@@ -5,9 +5,9 @@ export const data = [
     nameNa: 'Meztli',
     nameEs: 'Luna',
     description: 'El glifo de Meztli, nuestra Luna 🌙\nLa U representa el corte frontal de una vasija llena de pulque. 🏺\nEl circulo azul marino rodeado de puntos representa la noche estrellada. ✨',
-    position: [0, 10, 30],
-    rotation: [Math.PI / 2, 0, Math.PI / 1],
-    scale: 1.5,
+    position: [-22, 2, 0],
+    rotation: [Math.PI / 2, 0, -Math.PI / 2],
+    scale: 1,
     images: {
       thumbnail: {
         src: 'https://i.ibb.co/qDfqV5h/Meztli.webp',
@@ -22,7 +22,7 @@ export const data = [
     nameEs: 'Sol',
     description: 
     '🔴 El circulo rojo del interior representa a Tonatiuh, el sol.\n🔵 El anillo azul representa el cielo.\n🟢 El anillo verde representa el jade, la belleza.\n⚪ El último anillo está dividido en 20 segmentos que representan los 20 días del mes nahua.\n🧭 Las 4 flechas solares representan los 4 rumbos del universo.\n🔆 Los círculos pequeños del exterior representan a los 4 soles, las 4 eras antes de Tonatiuh.\n🟡 Todo sobre un fondo amarillo que representa la luz del sol.',
-    position: [0, 10, -30],
+    position: [0, 2, -22],
     rotation: [Math.PI / 2, 0, 0],
     scale: 4,
     images: {
@@ -37,9 +37,9 @@ export const data = [
     nameNa: 'Xolotl',
     nameEs: 'Venus',
     description: 'Las representaciones iconográficas de Venus son diversas; incluso, en el Templo Rojo de Cacaxtla se representó de forma humanizada, y en la lámina 58 del Códice Dresde la cabeza de la deidad descendente se plasmó por medio de una cruz o estrella.\n Si deseas saber más sobre la compleja iconografía de Venus te invito a leer el siguiente artículo: Representaciones de venus en el méxico prehispanico',
-    position: [-10, 30, 5],
-    rotation: [Math.PI / 2, 0, - Math.PI / 2],
-    scale: 1.5,
+    position: [-4, 0, 12],
+    rotation: [1.5, 0,4],
+    scale: 1,
     images: {
       thumbnail: {
         src: 'https://i.ibb.co/jy7yC1m/Venus.webp'
@@ -82,9 +82,9 @@ export const data = [
     nameNa: 'Yohualli',
     nameEs: 'La noche',
     description: '',
-    position: [10, 3, 5],
+    position: [18, 2, 10],
     rotation: [Math.PI / 2, 0, Math.PI / 2],
-    scale: 0.5,
+    scale: 1.5,
     images: {
       thumbnail: {
         src: 'https://i.ibb.co/wgDDxvX/Yohualli-labeled.webp'
@@ -97,9 +97,9 @@ export const data = [
     nameNa: 'Tonatiuh qualo',
     nameEs: 'Eclipse solar',
     description: '🇪🇸 Eclipse solar \n 🇲🇽 Tonatiuh cualo \nEste es un modelo 3D modelé tomando como referencia un glifo del códice borbónico que representa un eclipse solar. \nLa expresión tonatiuh cualo se traduce como "la oscuridad devoró al sol".',
-    position: [-10, 0, 1],
-    rotation: [Math.PI / 2, 0, - Math.PI / 2],
-    scale: 1,
+    position: [15, 2, 20],
+    rotation: [1.74, 0, 2.5],
+    scale: 1.5,
     images: {
       thumbnail: {
         src: 'https://i.ibb.co/Sdr5rMf/tonatiuh-cualo.webp'
@@ -112,9 +112,9 @@ export const data = [
     nameNa: 'Meztli cualo',
     nameEs: 'Eclipse lunar',
     description: 'Este glifo está compuesto por dos pictogramas: Yohualli "la noche" (parte izq.) y Meztli "la luna" (parte derecha) pues la traducción interpretada de "Meztli cualo" es "La oscuridad devoró a la luna".',
-    position: [-10, 0, 9],
-    rotation: [Math.PI / 2, 0, - Math.PI / 2],
-    scale: 1,
+    position: [20, 2, 0],
+    rotation: [1.5, 0, 1],
+    scale: 1.5,
     images: {
         thumbnail: {
         src: 'https://i.ibb.co/p4638ST/meztli-cualo-iluminated.webp'

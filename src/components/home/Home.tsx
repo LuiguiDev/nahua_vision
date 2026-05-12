@@ -16,7 +16,8 @@ const FEATURES = [
     button: 'Ir al planetario',
     path: '/app'
   },
-  {
+
+/*   {
     id: 'h-f-2',
     title: 'Quiz de astronomía Azteca',
     description: 'Prueba tus conocimientos sobre la cultura mexicana',
@@ -27,10 +28,11 @@ const FEATURES = [
     button: 'Tomar quiz',
     path: '/quiz'
   },
+ */
   {
     id: 'h-f-3',
     title: 'Fondos de pantalla GRATIS',
-    description: 'Descarga los fondos de pantalla diseñados en la cosmovisión prehispánica',
+    description: 'Descarga los fondos de pantalla con elementos inspirados en la cosmovisión prehispánica',
     image: {
       imgSrc:'https://i.ibb.co/kyzJqRH/h-f-3.webp',
       imgAlt:''
@@ -51,7 +53,7 @@ const FEATURES = [
   },
   {
     id: 'h-f-5',
-    title: 'Calendario lunar 2025',
+    title: 'Calendario lunar 2026',
     description: 'Diseñé una imagen para cada luna del año inspirandome en la cosmovisión prehispánica',
     image: {
       imgSrc:'https://i.ibb.co/LPckV0X/calendario-lunar-squarecomposition.webp',
