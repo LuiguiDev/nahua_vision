@@ -61,6 +61,17 @@ const FEATURES = [
     },
     button: 'Ver calendario',
     path: '/tonalli'
+  },
+  {
+    id: 'h-f-6',
+    title: 'Templo mayor en VR',
+    description: 'Realidad virtual para entender las etapas constructivas del templo mayor',
+    image: {
+      imgSrc: 'https://i.ibb.co/ms3LBMF/vr.jpg',
+      imgAlt: 'Visualización del templo mayor con proyecciones que nacen desde los cimientos para formar la esctructura general de lo que era el templo'
+    },
+    button: 'Ver templo',
+    path: '/templo-vr'
   }
 ]
 
