@@ -163,7 +163,7 @@ const Home = () => {
   return (
     <main className="page_container">
       <ShortPitch />
-      <div className="flex flex-col  lg:grid grid-cols-[1fr_200px] gap-5" >
+      <div className="w-full flex flex-col  lg:grid grid-cols-[1fr_200px] gap-5" >
         <Featured {...content} />
         <FeaturesSelector data={FEATURES} selectedFeature={selectedFeature} manageSelectFeature={manageSelectFeature}/>
       </div>
