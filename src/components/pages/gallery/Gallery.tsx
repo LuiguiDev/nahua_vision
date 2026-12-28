@@ -1,94 +1,96 @@
-import React, { useState } from 'react';
+import React from 'react';
 
 interface Wallpaper {
-  id: number;
+  id: string;
   name: string;
+  label: string;
   preview: string;
   fullRes: string;
-  description: string;
+  fileName: string;
 }
 
-const Gallery: React.FC = () => {
-  const wallpapers: Wallpaper[] = [
-    {
-      id: 1,
-      name: 'Tonatiuh',
-      preview: 'https://i.ibb.co/fz0VdN6q/Tonatiuh-labeled.webp',
-      fullRes: '/img/tonatiuh_labeled.png',
-      description: 'Sol azteca con glifos y elementos cosmológicos'
-    },
-    {
-      id: 2,
-      name: 'Venus',
-      preview: 'https://i.ibb.co/QFGFRghx/Venus-labeled.webp',
-      fullRes: '/img/venus_labeled.png',
-      description: 'Representación de Venus en la cosmovisión nahua'
-    },
-    {
-      id: 3,
-      name: 'Meztli',
-      preview: 'https://i.ibb.co/KcK1k5TP/Meztli-labeled.webp',
-      fullRes: '/img/meztli_labeled.png',
-      description: 'Luna con simbolismo y glifos nahuas'
-    }
-  ];
+const WALLPAPERS: Wallpaper[] = [
+  {
+    id: 'tonatiuh-labeled',
+    name: 'Tonatiuh',
+    label: 'Tonatiuh con etiqueta',
+    preview: 'https://i.ibb.co/fz0VdN6q/Tonatiuh-labeled.webp',
+    fullRes: '/img/tonatiuh_labeled.png',
+    fileName: 'Tonatiuh_NahuaVision_Wallpaper.png'
+  },
+  {
+    id: 'tonatiuh',
+    name: 'Tonatiuh',
+    label: 'Tonatiuh sin etiqueta',
+    preview: '/img/tonatiuh.webp',
+    fullRes: '/img/tonatiuh.webp',
+    fileName: 'Tonatiuh_sin_etiqueta_NahuaVision_Wallpaper.webp'
+  },
+  {
+    id: 'meztli-labeled',
+    name: 'Meztli',
+    label: 'Meztli',
+    preview: 'https://i.ibb.co/KcK1k5TP/Meztli-labeled.webp',
+    fullRes: '/img/meztli_labeled.png',
+    fileName: 'Meztli_NahuaVision_Wallpaper.png'
+  },
+  {
+    id: 'venus-labeled',
+    name: 'Xolotl · Quetzalcóatl',
+    label: 'Xolotl y Quetzalcóatl',
+    preview: 'https://i.ibb.co/QFGFRghx/Venus-labeled.webp',
+    fullRes: '/img/venus_labeled.png',
+    fileName: 'Xolotl_Quetzalcoatl_NahuaVision_Wallpaper.png'
+  }
+];
 
-  const [selectedWallpaper, setSelectedWallpaper] = useState<Wallpaper | null>(null);
+const WallpaperCard: React.FC<Wallpaper> = ({ name, label, preview, fullRes, fileName }) => (
+  <figure className="flex flex-col gap-2">
+    <div className="relative aspect-[164/292] rounded-[10px] overflow-hidden">
+      <img
+        src={preview}
+        alt={`Fondo ${label}`}
+        className="h-full object-cover object-bottom"
+      />
+      <div className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(to_top,rgba(0,0,0,0.95),rgba(0,0,0,0))]" />
+      <a
+        href={fullRes}
+        download={fileName}
+        aria-label={`Descargar ${label}`}
+        className="absolute right-0.5 bottom-0.5 size-11 flex items-center justify-center"
+      >
+        <span className="size-9 rounded-full bg-white text-black flex items-center justify-center">
+          <svg
+            className="size-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={2}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+          </svg>
+        </span>
+      </a>
+    </div>
+    <figcaption className="font-semibold leading-tight">{name}</figcaption>
+  </figure>
+);
 
-  const handleDownload = (wallpaper: Wallpaper) => {
-    const link = document.createElement('a');
-    link.href = wallpaper.fullRes;
-    link.download = `${wallpaper.name}_NahuaVision_Wallpaper.png`;
-    link.click();
-  };
+const Gallery: React.FC = () => (
+  <main className="page_container">
+    <div className="w-full pt-4 flex flex-col gap-6">
+      <h2 className="text-base font-normal leading-tight">Descarga tu fondo de pantalla</h2>
 
-  return (
-    <section className="py-12 bg-[#1d1d1b] text-white">
-      <div className="container mx-auto px-4 max-w-5xl">
-        <h2 className="text-3xl font-bold mb-8 text-[#C4C7FF]">Fondos de Pantalla</h2>
-        
-        <div className="grid md:grid-cols-3 gap-6">
-          {wallpapers.map((wallpaper) => (
-            <div 
-              key={wallpaper.id}
-              className="bg-[#C4C7FF]/10 rounded-lg overflow-hidden border border-[#C4C7FF]/20 transition-all duration-300 hover:scale-105 hover:shadow-lg"
-            >
-              <div className="relative">
-                <img 
-                  src={wallpaper.preview} 
-                  alt={wallpaper.name}
-                  className="w-full h-64 object-cover"
-                />
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1d1d1b]/80 to-transparent p-4">
-                  <h3 className="text-lg font-medium text-white">{wallpaper.name}</h3>
-                </div>
-              </div>
-              
-              <div className="p-4">
-                <p className="text-sm text-gray-300 mb-4">{wallpaper.description}</p>
-                
-                <button 
-                  onClick={() => handleDownload(wallpaper)}
-                  className="w-full bg-[#FF9A00] text-white py-2 rounded-md hover:bg-[#FF9A00]/90 transition-colors flex items-center justify-center"
-                >
-                  <svg 
-                    xmlns="http://www.w3.org/2000/svg" 
-                    className="h-5 w-5 mr-2" 
-                    viewBox="0 0 24 24" 
-                    fill="none" 
-                    stroke="currentColor"
-                  >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                  </svg>
-                  Descargar Fondo
-                </button>
-              </div>
-            </div>
-          ))}
-        </div>
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-3 gap-y-5 items-start">
+        {WALLPAPERS.map((wallpaper) => (
+          <WallpaperCard key={wallpaper.id} {...wallpaper} />
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </main>
+);
 
 export default Gallery;
