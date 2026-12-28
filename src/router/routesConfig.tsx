@@ -8,10 +8,10 @@ import MoonCalendar from "../components/pages/moon calendar/MoonCalendar";
 import Tonalli from "../components/pages/tonalli/Tonalli";
 import MDXBlogPost from "../components/blog/MDXBlogPost";
 import MDXBlog from "../components/blog/MDXBlog";
-import Nahuatl from "../components/aprende_nahuatl/AprendeNahuatl.tsx";
 import About from "../components/pages/about/About";
 import Gallery from "../components/pages/gallery/Gallery";
 import AprendeNahuatl from "../components/aprende_nahuatl/AprendeNahuatl.tsx";
+import { TemploVR } from "../components/pages/VR/TemploVR";
 
 
 interface RouteType {
@@ -85,6 +85,11 @@ const routesConfig: RouteType[] = [
     path: '*',
     element: <Page404 />,
     title: '404 - No Encontrado',
+  },
+  {
+    path: 'templo-vr',
+    element: <TemploVR />,
+    title: 'Templo mayor en VR'
   }
 ];
 
